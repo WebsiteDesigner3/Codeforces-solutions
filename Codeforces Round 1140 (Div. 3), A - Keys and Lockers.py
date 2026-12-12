@@ -1,4 +1,5 @@
 Date : 11-12-2026
+First rating : 360
 401771636
 t = int(input())
  
